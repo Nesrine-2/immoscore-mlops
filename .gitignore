@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Données, modèles et rapports du projet
+data/
+models/
+reports/
